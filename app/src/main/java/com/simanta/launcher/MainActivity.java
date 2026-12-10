@@ -50,8 +50,7 @@ public class MainActivity extends Activity {
       nm.createNotificationChannel(new NotificationChannel("ad", "Simanta Digiworks", NotificationManager.IMPORTANCE_LOW));
       b = new Notification.Builder(this, "ad");
     } else b = new Notification.Builder(this).setPriority(Notification.PRIORITY_LOW);
-    String text = "WhatsApp 97613975529 for custom launchers
-" + FB;
+    String text = "WhatsApp 97613975529 for custom launchers\n" + FB;
     b.setSmallIcon(android.R.drawable.ic_dialog_info).setContentTitle("Simanta Kerung Digiworks").setContentText("WhatsApp 97613975529 for custom launchers")
      .setStyle(new Notification.BigTextStyle().bigText(text)).setOnlyAlertOnce(true).setOngoing(true)
      .setContentIntent(PendingIntent.getActivity(this, 0, new Intent(Intent.ACTION_VIEW, Uri.parse(FB)), PendingIntent.FLAG_IMMUTABLE));
